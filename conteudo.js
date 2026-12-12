@@ -1,0 +1,147 @@
+// Conteúdo do site de instruções do Sculptor.
+// Para pôr um vídeo novo: preencha "fonte" e mude "estado" para "pronto".
+//
+// "fonte" aceita:
+//   - um link do YouTube (de preferência "não listado"): "https://youtu.be/XXXXXXXX"
+//   - um link do Google Drive: "https://drive.google.com/file/d/ID/view"
+//   - um arquivo .mp4 (caminho relativo ou link direto): "videos/01-apresentacao-do-site.mp4"
+//
+// "avisos": pontos do vídeo em que algo do sistema ainda vai mudar.
+//   "t" é o tempo no vídeo em segundos (clicar no aviso pula para esse ponto, em .mp4 e YouTube).
+
+window.CONTEUDO = {
+  titulo: "Sculptor · Instruções de uso",
+  modulos: [
+    {
+      id: "primeiros-passos",
+      nome: "Primeiros passos",
+      resumo: "O que é o site, o que é o painel e como entrar.",
+      secoes: [
+        {
+          id: "apresentacao-do-site",
+          nome: "Apresentação do site",
+          duracao: "0:51",
+          estado: "pronto",
+          fonte: "videos/01-apresentacao-do-site.mp4",
+          resumo: "Um passeio pelo site do salão, como a cliente vê."
+        },
+        {
+          id: "acesso-ao-painel",
+          nome: "Acesso ao painel",
+          duracao: "1:30",
+          estado: "pronto",
+          fonte: "videos/02-acesso-ao-painel.mp4",
+          resumo: "Como entrar no painel e o que aparece primeiro."
+        }
+      ]
+    },
+    {
+      id: "cadastros",
+      nome: "Cadastros",
+      resumo: "O primeiro passo: configurar o salão antes de usar a agenda.",
+      secoes: [
+        {
+          id: "cadastros-salao",
+          nome: "Cadastros e dados do salão",
+          duracao: "12:51",
+          estado: "pronto",
+          fonte: "videos/04-cadastros-salao.mp4",
+          resumo: "As opções de cadastro e os dados principais do salão.",
+          avisos: [
+            { t: 343, texto: "Marcações em aberto por cliente: o campo deve ser revisto ou retirado." }
+          ]
+        },
+        {
+          id: "feriados-e-folgas",
+          nome: "Feriados e folgas",
+          duracao: "5:35",
+          estado: "pronto",
+          fonte: "videos/03-feriados-e-folgas.mp4",
+          resumo: "Como fechar o salão em feriados e marcar folgas."
+        },
+        {
+          id: "servicos",
+          nome: "Serviços",
+          duracao: "16:15",
+          estado: "pronto",
+          fonte: "videos/05-servicos.mp4",
+          resumo: "Cadastro de serviços, categorias, preço e tempo por tamanho.",
+          avisos: [
+            { t: 31, texto: "Os campos Grupo e Categoria serão revistos." },
+            { t: 67, texto: "Os cards do site serão ligados às categorias cadastradas." },
+            { t: 162, texto: "\"Preço muda com tamanho\" e \"tempo muda com tamanho\" serão ajustados." },
+            { t: 960, texto: "Outras melhorias do painel estão a caminho." }
+          ]
+        },
+        {
+          id: "equipamentos-e-pagamentos",
+          nome: "Equipamentos e pagamentos",
+          duracao: "4:47",
+          estado: "pronto",
+          fonte: "videos/06-equipamentos-e-pagamentos.mp4",
+          resumo: "Equipamentos do salão e formas de pagamento aceitas."
+        },
+        {
+          id: "promocoes-e-pacotes",
+          nome: "Promoções e pacotes",
+          duracao: "7:04",
+          estado: "pronto",
+          fonte: "videos/07-promocoes-e-pacotes.mp4",
+          resumo: "Descontos de datas especiais, aniversário e pacotes de serviços.",
+          avisos: [
+            { t: 351, texto: "O cadastro de pacotes vai ser melhorado." },
+            { t: 381, texto: "Os pacotes também vão aparecer no agendamento pelo site." }
+          ]
+        },
+        {
+          id: "produtos-e-variaveis",
+          nome: "Produtos e variáveis",
+          duracao: "8:03",
+          estado: "pronto",
+          fonte: "videos/08-produtos-e-variaveis.mp4",
+          resumo: "Cadastro de produtos e suas variações.",
+          avisos: [
+            { t: 67, texto: "O cadastro de produtos vai ser melhorado." },
+            { t: 152, texto: "As variáveis ainda são um protótipo e serão fechadas depois do retorno do salão." }
+          ]
+        }
+      ]
+    },
+    {
+      id: "agenda",
+      nome: "Agenda",
+      resumo: "Marcar, mover e acompanhar os horários do dia.",
+      secoes: [{ id: "agenda", nome: "Usando a agenda", estado: "em-breve" }]
+    },
+    {
+      id: "clientes",
+      nome: "Clientes",
+      resumo: "Ficha de cada cliente, histórico e contato.",
+      secoes: [{ id: "clientes", nome: "Cadastro e histórico de clientes", estado: "em-breve" }]
+    },
+    {
+      id: "caixa",
+      nome: "Caixa",
+      resumo: "Abrir e fechar o caixa, entradas e saídas.",
+      secoes: [{ id: "caixa", nome: "Controle de caixa", estado: "em-breve" }]
+    },
+    {
+      id: "equipe",
+      nome: "Equipe",
+      resumo: "Profissionais do salão e os acessos de cada uma.",
+      secoes: [{ id: "equipe", nome: "Cadastro da equipe", estado: "em-breve" }]
+    },
+    {
+      id: "site",
+      nome: "Site",
+      resumo: "O que o site mostra e como ele se liga ao painel.",
+      secoes: [{ id: "site", nome: "O site no dia a dia", estado: "em-breve" }]
+    },
+    {
+      id: "funcionamento-completo",
+      nome: "Funcionamento completo",
+      resumo: "Um atendimento do começo ao fim: da marcação ao caixa.",
+      secoes: [{ id: "funcionamento-completo", nome: "Do agendamento ao caixa", estado: "em-breve" }]
+    }
+  ]
+};

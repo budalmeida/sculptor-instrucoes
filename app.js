@@ -94,7 +94,7 @@
     const alvo = proxima();
     const link = (x, txt, ic) => x ? `<a href="#/${chave(x.m, x.s)}">${ic}<span class="lbl">${txt}</span></a>` : `<a class="desab" aria-disabled="true">${ic}<span class="lbl">${txt}</span></a>`;
     doca.innerHTML = `<a class="doca-logo" href="#/" aria-label="Início">S.</a>
-      <a href="#/" class="${naAula ? "" : "ativo"}">Curso</a>
+      <a href="#/" class="${naAula ? "" : "ativo"}">Início</a>
       <a href="#/aulas" class="${location.hash === "#/aulas" ? "ativo" : ""}">Aulas</a>
       ${naAula ? link(ant, "Anterior", "←") + link(prox, "Próxima", "→")
         : alvo ? `<a href="#/${chave(alvo.m, alvo.s)}">▶<span class="lbl">${contar(todas).feitos ? "Continuar" : "Começar"}</span></a>` : ""}`;
@@ -121,7 +121,7 @@
       ${capaAlvo ? `<div class="capa"><video muted playsinline preload="metadata" src="${esc(capaAlvo.s.fonte)}#t=8" aria-hidden="true"></video>
         <a href="#/${chave(capaAlvo.m, capaAlvo.s)}" aria-label="Assistir ${esc(capaAlvo.s.nome)}"><span class="play"></span><span class="legenda">Módulo ${capaAlvo.mi + 1} · ${esc(capaAlvo.s.nome)}</span></a></div>` : ""}
       <div class="secao-titulo" id="aulas">
-        <div><p class="rotulo">Conteúdo do curso</p><h2 class="h2">Explore cada<br>módulo</h2></div>
+        <div><p class="rotulo">Todas as instruções</p><h2 class="h2">Explore cada<br>módulo</h2></div>
         <p>As aulas marcadas como "em breve" aparecem aqui assim que ficarem prontas.</p>
       </div>
       ${C.modulos.map((m, mi) => listaModulo(m, mi, null)).join("")}
@@ -148,7 +148,7 @@
     const avisos = nAv && pronto(s)
       ? `<section class="avisos"><h2>O que ainda vai mudar no sistema</h2><ul>${s.avisos.map((a) =>
           `<li><button data-t="${a.t}" aria-label="Ir para ${tempo(a.t)}">${tempo(a.t)}</button><span>${esc(a.texto)}</span></li>`).join("")}</ul></section>` : "";
-    main.innerHTML = `<a class="voltar" href="#/aulas">Voltar ao curso</a>
+    main.innerHTML = `<a class="voltar" href="#/aulas">Voltar às instruções</a>
       ${pronto(s) ? `<div class="player">${player(s)}</div><p id="retomar" class="retomar" hidden></p>` : `<div class="vazio">Esta aula está sendo preparada e aparece aqui em breve.</div>`}
       <div class="aula-cab">
         <div><span class="chip">Módulo ${mi + 1} · Aula ${si + 1}</span>

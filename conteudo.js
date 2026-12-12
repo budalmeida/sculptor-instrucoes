@@ -130,7 +130,43 @@ window.CONTEUDO = {
       id: "equipe",
       nome: "Equipe",
       resumo: "Profissionais do salão e os acessos de cada uma.",
-      secoes: [{ id: "equipe", nome: "Cadastro da equipe", estado: "em-breve" }]
+      secoes: [
+        {
+          id: "registro-de-profissional",
+          nome: "Registro de profissional",
+          duracao: "4:49",
+          estado: "pronto",
+          fonte: "videos/09-registro-de-profissional.mp4",
+          resumo: "Como cadastrar uma pessoa da equipe e dar o acesso dela.",
+          avisos: [
+            { t: 38, texto: "As permissões de acesso vão poder ser escolhidas para cada pessoa no cadastro." },
+            { t: 170, texto: "Vai dar para escolher \"dono\" ao adicionar uma pessoa." }
+          ]
+        },
+        {
+          id: "ficha-do-profissional",
+          nome: "Ficha do profissional",
+          duracao: "7:32",
+          estado: "pronto",
+          fonte: "videos/10-ficha-do-profissional.mp4",
+          resumo: "A ficha de cada profissional e o que dá para ajustar nela.",
+          avisos: [
+            { t: 361, texto: "O dono vai receber por e-mail a tabela de clientes e do caixa antes da limpeza automática." }
+          ]
+        },
+        {
+          id: "painel-da-equipe",
+          nome: "Painel da equipe",
+          duracao: "6:44",
+          estado: "pronto",
+          fonte: "videos/11-painel-da-equipe.mp4",
+          resumo: "O que cada profissional vê quando entra no painel.",
+          avisos: [
+            { t: 111, texto: "O telefone vai ser obrigatório no agendamento." },
+            { t: 138, texto: "A duração das mechas neste exemplo está errada no cadastro de teste." }
+          ]
+        }
+      ]
     },
     {
       id: "site",

@@ -84,13 +84,13 @@ window.CONTEUDO = {
         {
           id: "promocoes-e-pacotes",
           nome: "Promoções e pacotes",
-          duracao: "7:04",
+          duracao: "7:01",
           estado: "pronto",
           fonte: "videos/07-promocoes-e-pacotes.mp4",
           resumo: "Descontos de datas especiais, aniversário e pacotes de serviços.",
           avisos: [
-            { t: 351, texto: "O cadastro de pacotes vai ser melhorado." },
-            { t: 381, texto: "Os pacotes também vão aparecer no agendamento pelo site." }
+            { t: 348, texto: "O cadastro de pacotes vai ser melhorado." },
+            { t: 379, texto: "Os pacotes também vão aparecer no agendamento pelo site." }
           ]
         },
         {

@@ -116,13 +116,12 @@ window.CONTEUDO = {
         {
           id: "agenda",
           nome: "Usando a agenda",
-          duracao: "7:27",
+          duracao: "7:01",
           estado: "pronto",
           fonte: "videos/12-agenda.mp4",
           resumo: "Marcar, mover e acompanhar os horários do dia.",
           avisos: [
-            { t: 168, texto: "Vai dar para lançar um atendimento em horário que já passou." },
-            { t: 225, texto: "O aviso dos horários livres vai ser encurtado." }
+            { t: 199, texto: "O aviso dos horários livres vai ser encurtado." }
           ]
         }
       ]

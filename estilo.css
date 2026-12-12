@@ -1,6 +1,6 @@
 :root{
   --fundo:#faf7f4; --cartao:#fff; --texto:#2a2522; --suave:#6f6560; --linha:#e8e1db;
-  --destaque:#9b5d73; --destaque-claro:#f4e9ee; --aviso:#8a5a00; --aviso-fundo:#fff6e0;
+  --destaque:#9b5d73; --destaque-claro:#f4e9ee; --aviso:#8a5a00; --ok:#3f7d5a; --aviso-fundo:#fff6e0;
   font-family: system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
 }
 *{box-sizing:border-box}
@@ -53,3 +53,28 @@ a{color:var(--destaque)}
   .menu.aberto{display:block}
   .conteudo{padding:22px 18px 48px}
 }
+/* progresso */
+.menu a{align-items:flex-start}
+.menu a .nome{flex:1}
+.check{flex:0 0 18px;height:18px;border-radius:50%;border:1.5px solid var(--linha);font-size:.7rem;line-height:16px;text-align:center;margin-top:3px;color:#fff}
+.check.ok{background:var(--ok);border-color:var(--ok)}
+.check.vazio-ic{border-style:dashed}
+.menu-prog{padding:4px 10px 6px;font-size:.8rem;color:var(--suave)}
+.menu-prog .barra{margin-top:4px}
+.barra{height:6px;background:var(--linha);border-radius:99px;overflow:hidden}
+.barra span{display:block;height:100%;background:var(--ok);border-radius:99px;transition:width .3s}
+.geral{background:var(--cartao);border:1px solid var(--linha);border-radius:14px;padding:16px 18px;margin:0 0 22px;display:grid;gap:10px}
+.geral .barra{height:10px}
+.continuar{justify-self:start;background:var(--destaque);color:#fff;text-decoration:none;border-radius:10px;padding:9px 16px;font-weight:600}
+.parabens{margin:0;color:var(--ok);font-weight:600}
+.card .barra{margin:0 0 8px}
+.card.completo{border-color:var(--ok)}
+.selo{font-size:.72rem;color:var(--ok);font-weight:600;white-space:nowrap}
+.titulo-linha{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.titulo-linha h1{margin:0}
+.btn-visto{font:inherit;font-size:.9rem;border:1.5px solid var(--linha);background:var(--cartao);border-radius:99px;padding:6px 14px;cursor:pointer;color:var(--texto)}
+.btn-visto.ok{background:var(--ok);border-color:var(--ok);color:#fff;font-weight:600}
+.retomar{margin:-8px 0 16px;font-size:.9rem;color:var(--suave)}
+.retomar button,.zerar button{font:inherit;border:0;background:none;color:var(--destaque);text-decoration:underline;cursor:pointer;padding:0}
+.zerar{margin:28px 0 0;font-size:.88rem}
+.nota{font-size:.85rem;color:var(--suave);margin:8px 0 0}

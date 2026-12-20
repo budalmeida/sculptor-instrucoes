@@ -123,6 +123,41 @@ window.CONTEUDO = {
           avisos: [
             { t: 199, texto: "O aviso dos horários livres vai ser encurtado." }
           ]
+        },
+        {
+          id: "whatsapp-na-agenda",
+          nome: "WhatsApp na agenda",
+          duracao: "8:42",
+          estado: "pronto",
+          fonte: "videos/13-whatsapp-na-agenda.mp4",
+          resumo: "Como o WhatsApp se liga à agenda."
+        },
+        {
+          id: "comanda-e-pagamento",
+          nome: "Comanda e pagamento",
+          duracao: "4:31",
+          estado: "pronto",
+          fonte: "videos/14-comanda-e-pagamento.mp4",
+          resumo: "Abrir a comanda do atendimento e receber o pagamento."
+        },
+        {
+          id: "marcacao-no-balcao-e-busca-de-cliente",
+          nome: "Marcação no balcão e busca de cliente",
+          duracao: "4:46",
+          estado: "pronto",
+          fonte: "videos/15-marcacao-no-balcao-e-busca-de-cliente.mp4",
+          resumo: "Marcar um horário no balcão e encontrar a cliente no cadastro."
+        },
+        {
+          id: "faltas-marcacao-pelo-site-e-bloqueio",
+          nome: "Faltas, marcação pelo site e bloqueio",
+          duracao: "4:09",
+          estado: "pronto",
+          fonte: "videos/16-faltas-marcacao-pelo-site-e-bloqueio.mp4",
+          resumo: "Registrar faltas, ver as marcações feitas pelo site e bloquear horários.",
+          avisos: [
+            { t: 118, texto: "Com \"sem preferência\", o site vai oferecer o horário de quem estiver livre em vez de mandar só para o WhatsApp." }
+          ]
         }
       ]
     },

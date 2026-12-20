@@ -84,14 +84,12 @@ window.CONTEUDO = {
         {
           id: "promocoes-e-pacotes",
           nome: "Promoções e pacotes",
-          duracao: "7:01",
+          duracao: "10:09",
           estado: "pronto",
           fonte: "videos/07-promocoes-e-pacotes.mp4",
           resumo: "Descontos de datas especiais, aniversário e pacotes de serviços.",
           avisos: [
-            { t: 256, texto: "A seção de pacotes vai seguir o mesmo modelo das promoções." },
-            { t: 348, texto: "O cadastro de pacotes vai ser melhorado." },
-            { t: 379, texto: "Os pacotes também vão aparecer no agendamento pelo site." }
+            { t: 484, texto: "Na versão final, o pacote do dia terá desconto em cada serviço, em vez de preço fixo." }
           ]
         },
         {
@@ -157,6 +155,26 @@ window.CONTEUDO = {
           resumo: "Registrar faltas, ver as marcações feitas pelo site e bloquear horários.",
           avisos: [
             { t: 118, texto: "Com \"sem preferência\", o site vai oferecer o horário de quem estiver livre em vez de mandar só para o WhatsApp." }
+          ]
+        },
+        {
+          id: "busca-e-cadastro-de-cliente-no-agendamento",
+          nome: "Busca e cadastro de cliente no agendamento",
+          duracao: "2:01",
+          estado: "pronto",
+          fonte: "videos/17-busca-e-cadastro-de-cliente-no-agendamento.mp4",
+          resumo: "Encontrar a cliente ou cadastrar uma nova na hora de marcar."
+        },
+        {
+          id: "pacotes-na-agenda",
+          nome: "Pacotes na agenda",
+          duracao: "8:58",
+          estado: "pronto",
+          fonte: "videos/18-pacotes-na-agenda.mp4",
+          resumo: "Como os pacotes aparecem e são marcados na agenda.",
+          avisos: [
+            { t: 164, texto: "O pacote do dia vai ter desconto em cada serviço, em vez de preço fixo." },
+            { t: 296, texto: "O site vai mostrar todos os pacotes marcados para aparecer no site, com o desconto. Hoje mostra só o pacote do dia." }
           ]
         }
       ]

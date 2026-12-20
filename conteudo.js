@@ -168,13 +168,12 @@ window.CONTEUDO = {
         {
           id: "pacotes-na-agenda",
           nome: "Pacotes na agenda",
-          duracao: "8:58",
+          duracao: "8:10",
           estado: "pronto",
           fonte: "videos/18-pacotes-na-agenda.mp4",
           resumo: "Como os pacotes aparecem e são marcados na agenda.",
           avisos: [
-            { t: 164, texto: "O pacote do dia vai ter desconto em cada serviço, em vez de preço fixo." },
-            { t: 296, texto: "O site vai mostrar todos os pacotes marcados para aparecer no site, com o desconto. Hoje mostra só o pacote do dia." }
+            { t: 164, texto: "O pacote do dia vai ter desconto em cada serviço, em vez de preço fixo." }
           ]
         }
       ]

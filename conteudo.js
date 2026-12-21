@@ -182,13 +182,40 @@ window.CONTEUDO = {
       id: "clientes",
       nome: "Clientes",
       resumo: "Ficha de cada cliente, histórico e contato.",
-      secoes: [{ id: "clientes", nome: "Cadastro e histórico de clientes", estado: "em-breve" }]
+      secoes: [
+        {
+          id: "ficha-e-busca",
+          nome: "Ficha e busca de clientes",
+          duracao: "5:54",
+          estado: "pronto",
+          fonte: "videos/19-clientes-ficha-e-busca.mp4",
+          resumo: "Buscar uma cliente, ver a ficha, juntar fichas repetidas e adicionar cliente."
+        },
+        {
+          id: "lembretes-e-aniversarios",
+          nome: "Lembretes e aniversários",
+          duracao: "5:03",
+          estado: "pronto",
+          fonte: "videos/20-clientes-lembretes-e-aniversarios.mp4",
+          resumo: "Os lembretes e os aniversários das clientes."
+        }
+      ]
     },
     {
       id: "caixa",
       nome: "Caixa",
-      resumo: "Abrir e fechar o caixa, entradas e saídas.",
-      secoes: [{ id: "caixa", nome: "Controle de caixa", estado: "em-breve" }]
+      resumo: "Comandas, filtros e o controle do caixa.",
+      secoes: [
+        {
+          id: "comandas-e-filtros",
+          nome: "Comandas e filtros",
+          duracao: "6:10",
+          estado: "pronto",
+          fonte: "videos/21-caixa-comandas-e-filtros.mp4",
+          resumo: "As comandas no caixa e como filtrar o que aparece."
+        },
+        { id: "mais-caixa", nome: "Mais aulas do caixa", estado: "em-breve" }
+      ]
     },
     {
       id: "equipe",

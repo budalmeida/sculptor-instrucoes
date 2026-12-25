@@ -60,18 +60,20 @@ window.CONTEUDO = {
           resumo: "Como fechar o salão em feriados e marcar folgas."
         },
         {
-          id: "servicos",
-          nome: "Serviços",
-          duracao: "16:15",
+          id: "servicos-parte-1",
+          nome: "Serviços · parte 1",
+          duracao: "5:04",
           estado: "pronto",
-          fonte: "videos/05-servicos.mp4",
-          resumo: "Cadastro de serviços, categorias, preço e tempo por tamanho.",
-          avisos: [
-            { t: 31, texto: "Os campos Grupo e Categoria serão revistos." },
-            { t: 67, texto: "Os cards do site serão ligados às categorias cadastradas." },
-            { t: 162, texto: "\"Preço muda com tamanho\" e \"tempo muda com tamanho\" serão ajustados." },
-            { t: 960, texto: "Outras melhorias do painel estão a caminho." }
-          ]
+          fonte: "videos/05-servicos-parte-1.mp4",
+          resumo: "Nome, categoria, tempo e etapas, equipamento, limpeza, variáveis e tempo por tamanho de cabelo."
+        },
+        {
+          id: "servicos-parte-2",
+          nome: "Serviços · parte 2",
+          duracao: "2:28",
+          estado: "pronto",
+          fonte: "videos/05-servicos-parte-2.mp4",
+          resumo: "Preço e comissão, quem faz, o serviço aparecendo no site e a marcação."
         },
         {
           id: "equipamentos-e-pagamentos",
